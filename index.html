@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Safe at the Table — Remote Work Safety</title>
+<title>Safe at the Table — Remote Work Safety · Washington, DC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;0,9..144,900;1,9..144,400&family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
@@ -237,7 +237,7 @@
     border-bottom: 1px solid var(--border);
     background: var(--cream-dark);
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     min-height: 420px;
   }
   .hero-card-col {
@@ -250,6 +250,7 @@
     min-height: 420px;
     position: relative;
   }
+  .hero-map-col iframe { width:100%; height:100%; min-height:420px; }
   .hero-card {
     background: #fff;
     border: 1px solid var(--border);
@@ -1735,8 +1736,8 @@ document.addEventListener('DOMContentLoaded', function() {
 <!-- ─── NAV ─── -->
 <nav>
   <div class="nav-logos">
-    <!-- Safe at the Table logo -->
-    <a href="/" class="hl-logo" aria-label="Safe at the Table">
+    <!-- Safe at the Table DC logo -->
+    <a href="/" class="hl-logo" aria-label="Safe at the Table DC">
       <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
         <!-- WiFi arcs -->
         <path d="M16 22 C16 22 16 22 16 22" stroke="var(--orange)" stroke-width="2.5" stroke-linecap="round"/>
@@ -1749,6 +1750,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </svg>
       <div class="hl-logo-text">
         <span class="hl-name">Safe at the Table</span>
+        <span class="hl-rva">DC</span>
       </div>
     </a>
     <div class="nav-sep"></div>
@@ -1781,9 +1783,10 @@ document.addEventListener('DOMContentLoaded', function() {
         <div class="about-venue-card">
           <img src="images/logo/afterglow.png" alt="Afterglow Coffee Cooperative" class="about-venue-logo">
           <h3>Afterglow Coffee Cooperative</h3>
-          <p class="about-venue-tag">A worker-owned coffee roaster and café</p>
+          <p class="about-venue-tag">A worker-owned coffee roaster and café in Washington, DC</p>
           <p class="about-venue-copy">Worker-owned and community-rooted, Afterglow is exactly the kind of space where learning digital safety just makes sense. Every Friday they make room for us — and for you.</p>
           <div class="about-venue-meta">
+            <span>📍 1400 Pennsylvania Ave, Washington, DC</span>
             <span>📅 Sessions every Friday 11 AM – 12 PM</span>
           </div>
           <a href="https://www.afterglowcoffee.com" target="_blank" class="about-venue-link">afterglowcoffee.com →</a>
@@ -1853,7 +1856,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- ─── NEWSLETTER RIBBON (the one dedicated div pointing to The Brief) ─── -->
 <div class="series-instance-strip">
-  <span>Part of <a href="The Brief.html"><strong>The Brief</strong></a> — a community resilience newsletter.</span>
+  <span>Part of <a href="The Brief.html"><strong>The Brief</strong></a> — a Washington, DC community resilience newsletter.</span>
   <a href="The Brief.html" class="sis-cta">Read it →</a>
 </div>
 
@@ -1872,9 +1875,10 @@ document.addEventListener('DOMContentLoaded', function() {
         <path d="M13 25 Q13 27.5 16 27.5 Q19 27.5 19 25" stroke="var(--gold)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
       </svg>
       <h1 class="hero-brand-name">Safe at<br>the Table</h1>
+      <span class="hero-brand-rva">DC</span>
       <div class="hero-bumper">Good coffee. Good people.<br>Now let's talk about your WiFi.</div>
       <div class="hero-sub-lockup">
-        <span class="hero-eyebrow-small">Free · Fridays 11 AM</span>
+        <span class="hero-eyebrow-small">Free · Fridays 11 AM · 1400 Pennsylvania Ave, Washington, DC</span>
         <div class="hero-partner-row">
           <span class="hero-partner-label">Venue partner</span>
           <a href="https://www.afterglowcoffee.com" target="_blank">
@@ -1943,6 +1947,7 @@ document.addEventListener('DOMContentLoaded', function() {
       </div>
       <div class="hero-address">
         <strong>Afterglow Coffee Cooperative</strong>
+        1400 Pennsylvania Ave, Washington, DC<br>
         (804) 214-4210
       </div>
     </div>
@@ -1971,6 +1976,16 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
   </div><!-- end hero-card-col -->
+  <div class="hero-map-col">
+    <iframe
+      src="https://www.openstreetmap.org/export/embed.html?bbox=-77.0361%2C38.8934%2C-77.0281%2C38.8984&amp;layer=mapnik&amp;marker=38.8959%2C-77.0321"
+      width="100%" height="100%" style="border:0;display:block;" loading="lazy"
+      title="Afterglow Coffee Cooperative — 1400 Pennsylvania Ave, Washington, DC">
+    </iframe>
+    <div style="position:absolute;bottom:8px;left:50%;transform:translateX(-50%);background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:4px 10px;font-family:'DM Mono',monospace;font-size:10px;letter-spacing:.04em;color:var(--ink-mid);white-space:nowrap;pointer-events:none;">
+      1400 Pennsylvania Ave · Washington, DC
+    </div>
+  </div>
 </div>
 
 
@@ -2082,7 +2097,7 @@ document.addEventListener('DOMContentLoaded', function() {
     <input type="email" placeholder="your@email.com" id="email-input">
     <button onclick="handleRSVP()">Get your spot →</button>
   </div>
-  <p style="font-size:12px;color:rgba(255,255,255,.4);margin-top:1rem;">Exclusively at Afterglow Coffee Cooperative · Fridays 11 AM</p>
+  <p style="font-size:12px;color:rgba(255,255,255,.4);margin-top:1rem;">Exclusively at Afterglow Coffee Cooperative · 1400 Pennsylvania Ave, Washington, DC · Fridays 11 AM</p>
 </section>
 
 <!-- ─── FOOTER ─── -->
@@ -2097,6 +2112,7 @@ document.addEventListener('DOMContentLoaded', function() {
       <h4>Afterglow Coffee</h4>
       <a href="https://www.afterglowcoffee.com" target="_blank">afterglowcoffee.com</a>
       <a href="tel:+18042144210">(804) 214-4210</a>
+      <p>1400 Pennsylvania Ave<br>Washington, DC</p>
       <p style="margin-top:.5rem">Wed – Sun · 8 AM – 6 PM</p>
     </div>
     <div class="footer-col">
@@ -2106,8 +2122,8 @@ document.addEventListener('DOMContentLoaded', function() {
     </div>
   </div>
   <div class="footer-bottom">
-    <span>© 2026 · Safe at the Table · Free and community-led</span>
-    <span>Founding venue: Afterglow Coffee Cooperative</span><div class="footer-sponsor">Hardware sponsored by <a href="https://www.gl-inet.com" target="_blank">GL.iNet</a></div>
+    <span>© 2026 · Safe at the Table · Free, community-led, Washington, DC</span>
+    <span>Founding venue: Afterglow Coffee Cooperative · Washington, DC</span><div class="footer-sponsor">Hardware sponsored by <a href="https://www.gl-inet.com" target="_blank">GL.iNet</a></div>
   </div>
 </footer>
 
